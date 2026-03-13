@@ -33,6 +33,10 @@
     "plugin",
     "fixture"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/EmanueleMinotto/playwright-skip-aftereach-plugin"
+  },
   "author": "Emanuele Minotto",
   "license": "MIT",
   "peerDependencies": {
