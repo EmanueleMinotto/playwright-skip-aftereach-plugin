@@ -1,0 +1,47 @@
+{
+  "name": "playwright-skip-aftereach-plugin",
+  "version": "1.0.0",
+  "description": "Playwright plugin that skips afterEach hooks when a test is dynamically skipped",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./install": {
+      "types": "./dist/install.d.ts",
+      "import": "./dist/install.mjs",
+      "require": "./dist/install.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts src/install.ts --format cjs,esm --dts",
+    "test": "playwright test",
+    "test:coverage": "c8 playwright test",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "skip",
+    "afterEach",
+    "hook",
+    "plugin",
+    "fixture"
+  ],
+  "author": "Emanuele Minotto",
+  "license": "MIT",
+  "peerDependencies": {
+    "@playwright/test": ">=1.30.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^20.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}

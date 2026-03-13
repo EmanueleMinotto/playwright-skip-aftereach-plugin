@@ -1,0 +1,11 @@
+src/
+tests/
+node_modules/
+test-results/
+playwright-report/
+.playwright/
+*.tsbuildinfo
+.github/
+.gitignore
+playwright.config.ts
+tsconfig.json
